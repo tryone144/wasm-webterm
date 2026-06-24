@@ -30,18 +30,18 @@
     "comlink": "^4.4.2",
     "js-untar": "^2.0.0",
     "local-echo": "github:wavesoft/local-echo",
-    "pako": "^2.1.0",
-    "shell-quote": "^1.8.3",
+    "pako": "^2.2.0",
+    "shell-quote": "^1.8.4",
     "xterm-addon-fit": "^0.5.0"
   },
   "devDependencies": {
-    "@swc/core": "^1.15.3",
-    "memfs": "^4.51.0",
-    "prettier": "^3.6.2",
+    "@swc/core": "^1.15.43",
+    "memfs": "^4.57.8",
+    "prettier": "^3.8.4",
     "process": "^0.11.10",
-    "swc-loader": "^0.2.6",
-    "webpack": "^5.103.0",
-    "webpack-cli": "^6.0.1"
+    "swc-loader": "^0.2.7",
+    "webpack": "^5.107.2",
+    "webpack-cli": "^7.0.3"
   },
   "peerDependencies": {
     "xterm": ">4.9.0 <=4.19.0"
